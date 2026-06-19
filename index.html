@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Party | Indie Browser Arcade</title>
+  <meta name="description" content="Pixel Party is a colorful browser arcade packed with fast, playable mini games.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page">
+  <div class="pixel-sky" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Pixel Party home">
+      <img src="assets/logo.svg" alt="" width="188" height="72">
+    </a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#games">Games</a>
+      <a href="#featured">Featured</a>
+      <a href="#cabinet">Cabinet</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero arcade-band">
+      <div class="hero-copy">
+        <p class="eyebrow">Open all night in your browser</p>
+        <h1>Pixel Party</h1>
+        <p class="tagline">A neon-charged mini arcade where classic games got dressed for a midnight block party.</p>
+        <div class="hero-actions">
+          <a class="mega-button" href="#games"><span>Pick a Game</span></a>
+          <a class="ghost-button" href="games/snake.html">Play Snake Rush</a>
+        </div>
+      </div>
+      <div class="hero-machine" aria-hidden="true">
+        <div class="marquee">PARTY MODE</div>
+        <div class="screen">
+          <span class="sprite sprite-a"></span>
+          <span class="sprite sprite-b"></span>
+          <span class="sprite sprite-c"></span>
+          <span class="scanline"></span>
+        </div>
+        <div class="controls">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="featured-section">
+      <div class="section-kicker">Tonight's headliner</div>
+      <article class="featured-game">
+        <div>
+          <h2>Snake Rush</h2>
+          <p>Thread through snack comets, chase streak bonuses, and keep your growing pixel train out of trouble.</p>
+        </div>
+        <a class="coin-link" href="games/snake.html">Play Featured</a>
+      </article>
+    </section>
+
+    <section id="games" class="game-gallery" aria-label="Game list">
+      <div class="section-heading">
+        <p class="section-kicker">Choose your cabinet</p>
+        <h2>Three games, zero downloads, all noise.</h2>
+      </div>
+
+      <div class="game-grid">
+        <article class="game-card hot-card">
+          <img src="assets/preview-snake.svg" alt="Pixel-art preview of Snake Rush" width="520" height="320">
+          <div class="card-body">
+            <p class="game-meta">Arcade reflex</p>
+            <h3>Snake Rush</h3>
+            <p>Eat glowing snacks, avoid your tail, and push the speed until the grid starts sweating.</p>
+            <a class="play-button" href="games/snake.html">Play</a>
+          </div>
+        </article>
+
+        <article class="game-card electric-card">
+          <img src="assets/preview-tiles.svg" alt="Pixel-art preview of 2048 Neon Tiles" width="520" height="320">
+          <div class="card-body">
+            <p class="game-meta">Puzzle combo</p>
+            <h3>2048 Neon Tiles</h3>
+            <p>Slide, merge, and stack glowing chips into a ridiculous number without choking the board.</p>
+            <a class="play-button" href="games/tiles.html">Play</a>
+          </div>
+        </article>
+
+        <article class="game-card punch-card">
+          <img src="assets/preview-breakout.svg" alt="Pixel-art preview of Brick Pop Blitz" width="520" height="320">
+          <div class="card-body">
+            <p class="game-meta">Ball bounce</p>
+            <h3>Brick Pop Blitz</h3>
+            <p>Smash candy-colored brick walls with a hyperactive ball and a paddle built for drama.</p>
+            <a class="play-button" href="games/breakout.html">Play</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="cabinet" class="cabinet-strip" aria-label="Pixel Party cabinet stats">
+      <div>
+        <strong>3</strong>
+        <span>playable cabinets</span>
+      </div>
+      <div>
+        <strong>0</strong>
+        <span>downloads</span>
+      </div>
+      <div>
+        <strong>∞</strong>
+        <span>restart energy</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Pixel Party</span>
+    <span>Made for keyboard taps, snack breaks, and one more round.</span>
+  </footer>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

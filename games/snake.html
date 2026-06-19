@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Rush | Pixel Party</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="game-page snake-theme">
+  <div class="pixel-sky" aria-hidden="true"></div>
+  <header class="site-header compact-header">
+    <a class="brand" href="../index.html" aria-label="Pixel Party home">
+      <img src="../assets/logo.svg" alt="" width="156" height="60">
+    </a>
+    <nav class="main-nav" aria-label="Game navigation">
+      <a href="../index.html">Home</a>
+      <a href="tiles.html">2048</a>
+      <a href="breakout.html">Breakout</a>
+    </nav>
+  </header>
+
+  <main class="game-shell">
+    <section class="game-topper">
+      <div>
+        <p class="section-kicker">Fast food, faster turns</p>
+        <h1>Snake Rush</h1>
+      </div>
+      <div class="score-rack">
+        <div><span>Score</span><strong id="score">0</strong></div>
+        <div><span>Best</span><strong id="best">0</strong></div>
+      </div>
+    </section>
+
+    <section class="play-stage">
+      <canvas id="snakeCanvas" width="560" height="560" aria-label="Snake Rush game board"></canvas>
+      <aside class="game-panel">
+        <p>Use arrow keys or WASD. Eat snacks, chain streaks, and avoid the walls and your own tail.</p>
+        <div class="d-pad" aria-label="Touch controls">
+          <button type="button" data-dir="up" aria-label="Move up">▲</button>
+          <button type="button" data-dir="left" aria-label="Move left">◀</button>
+          <button type="button" data-dir="down" aria-label="Move down">▼</button>
+          <button type="button" data-dir="right" aria-label="Move right">▶</button>
+        </div>
+        <div class="button-row">
+          <button class="arcade-button" id="restart" type="button">Restart</button>
+          <a class="arcade-button secondary" href="../index.html">Back Home</a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="../js/site.js"></script>
+  <script src="../js/snake.js"></script>
+</body>
+</html>

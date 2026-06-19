@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" role="img" aria-labelledby="title desc">
+  <title id="title">Brick Pop Blitz preview</title>
+  <desc id="desc">A breakout game preview with glowing bricks, ball, and paddle.</desc>
+  <rect width="520" height="320" fill="#070713"/>
+  <g stroke="rgba(255,255,255,.07)" stroke-width="1">
+    <path d="M0 32h520M0 64h520M0 96h520M0 128h520M0 160h520M0 192h520M0 224h520M0 256h520M0 288h520"/>
+    <path d="M32 0v320M64 0v320M96 0v320M128 0v320M160 0v320M192 0v320M224 0v320M256 0v320M288 0v320M320 0v320M352 0v320M384 0v320M416 0v320M448 0v320M480 0v320"/>
+  </g>
+  <g shape-rendering="crispEdges">
+    <rect x="58" y="48" width="56" height="22" fill="#ff3da6"/>
+    <rect x="124" y="48" width="56" height="22" fill="#ffe14f"/>
+    <rect x="190" y="48" width="56" height="22" fill="#36f6ff"/>
+    <rect x="256" y="48" width="56" height="22" fill="#72ff6a"/>
+    <rect x="322" y="48" width="56" height="22" fill="#ff8a36"/>
+    <rect x="388" y="48" width="56" height="22" fill="#8d5cff"/>
+    <rect x="58" y="82" width="56" height="22" fill="#36f6ff"/>
+    <rect x="124" y="82" width="56" height="22" fill="#ff8a36"/>
+    <rect x="190" y="82" width="56" height="22" fill="#ff3da6"/>
+    <rect x="256" y="82" width="56" height="22" fill="#ffe14f"/>
+    <rect x="322" y="82" width="56" height="22" fill="#72ff6a"/>
+    <rect x="388" y="82" width="56" height="22" fill="#36f6ff"/>
+    <rect x="92" y="116" width="56" height="22" fill="#72ff6a"/>
+    <rect x="158" y="116" width="56" height="22" fill="#8d5cff"/>
+    <rect x="224" y="116" width="56" height="22" fill="#ff3da6"/>
+    <rect x="290" y="116" width="56" height="22" fill="#36f6ff"/>
+    <rect x="356" y="116" width="56" height="22" fill="#ffe14f"/>
+    <rect x="236" y="226" width="116" height="16" fill="#ffe14f"/>
+    <rect x="254" y="218" width="80" height="8" fill="#ff3da6"/>
+    <rect x="320" y="176" width="22" height="22" fill="#fff7d8"/>
+    <rect x="326" y="182" width="10" height="10" fill="#36f6ff"/>
+    <path d="M342 170h20v8h-20v-8Zm-42 26h20v8h-20v-8Z" fill="#36f6ff"/>
+    <path d="M120 210h24v-24h24v24h24v24h-24v24h-24v-24h-24v-24Z" fill="#ff3da6" opacity=".9"/>
+  </g>
+</svg>
